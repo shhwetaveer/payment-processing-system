@@ -1,0 +1,270 @@
+[2026-05-09T09:13:32.282Z] INFO: Server running on port 3000 
+[2026-05-09T09:13:32.287Z] INFO: Retry scheduler started 
+[2026-05-09T09:18:49.168Z] INFO: POST /api/v1/payments 
+[2026-05-09T09:18:49.298Z] INFO: Payment created {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07","amount":99.99,"currency":"USD"}
+[2026-05-09T09:20:50.823Z] INFO: POST /api/v1/payments/4e88467e-e1a1-4591-a3cb-1850236adc07/process 
+[2026-05-09T09:20:50.899Z] INFO: Payment processing started {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07"}
+[2026-05-09T09:20:51.630Z] INFO: Gateway success {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07","amount":99.99}
+[2026-05-09T09:20:51.682Z] INFO: Payment succeeded {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07","gatewayRef":"GW-1778318451632"}
+[2026-05-09T09:22:17.934Z] INFO: GET /api/v1/payments/4e88467e-e1a1-4591-a3cb-1850236adc07 
+[2026-05-09T09:28:38.067Z] INFO: GET /api/v1/payments 
+[2026-05-09T09:29:20.319Z] INFO: POST /api/v1/payments 
+[2026-05-09T09:29:20.334Z] INFO: Duplicate request — returning existing payment {"idempotencyKey":"da08e23e-df94-4bc2-b559-098c709f760c"}
+[2026-05-09T09:31:47.975Z] INFO: Server running on port 3000 
+[2026-05-09T09:31:47.982Z] INFO: Retry scheduler started 
+[2026-05-09T09:34:23.974Z] INFO: POST /api/v1/payments 
+[2026-05-09T09:34:23.991Z] ERROR: Unhandled error Cannot read properties of undefined (reading 'map') {"stack":"TypeError: Cannot read properties of undefined (reading 'map')\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\middleware\\validate.js:8:36\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:186:3)","path":"/api/v1/payments","method":"POST"}
+[2026-05-09T09:34:50.397Z] INFO: POST /api/v1/payments 
+[2026-05-09T09:34:50.442Z] INFO: Payment created {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47","amount":50,"currency":"USD"}
+[2026-05-09T09:35:31.670Z] INFO: POST /api/v1/payments/d50537b3-10ea-49bc-90f7-35c204f5ae47/process 
+[2026-05-09T09:35:31.728Z] INFO: Payment processing started {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47"}
+[2026-05-09T09:35:31.731Z] WARN: Gateway failure {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47"}
+[2026-05-09T09:35:31.781Z] WARN: Payment failed — retry scheduled {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47","retryCount":1,"nextRetryAt":"2026-05-09T09:35:33.736Z"}
+[2026-05-09T09:35:38.356Z] INFO: Found 1 payment(s) due for retry 
+[2026-05-09T09:35:38.358Z] INFO: Retrying payment {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47","retryCount":1}
+[2026-05-09T09:35:38.398Z] INFO: Payment processing started {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47"}
+[2026-05-09T09:35:38.401Z] WARN: Gateway failure {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47"}
+[2026-05-09T09:35:38.444Z] WARN: Payment failed — retry scheduled {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47","retryCount":2,"nextRetryAt":"2026-05-09T09:35:42.403Z"}
+[2026-05-09T09:35:43.368Z] INFO: Found 1 payment(s) due for retry 
+[2026-05-09T09:35:43.369Z] INFO: Retrying payment {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47","retryCount":2}
+[2026-05-09T09:35:43.454Z] INFO: Payment processing started {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47"}
+[2026-05-09T09:35:43.456Z] WARN: Gateway failure {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47"}
+[2026-05-09T09:35:43.564Z] WARN: Payment permanently failed {"paymentId":"d50537b3-10ea-49bc-90f7-35c204f5ae47","retryCount":3,"nextRetryAt":null}
+[2026-05-09T09:36:54.685Z] INFO: POST /api/v1/payments/d50537b3-10ea-49bc-90f7-35c204f5ae47 
+[2026-05-09T09:37:06.908Z] INFO: POST /api/v1/payments/d50537b3-10ea-49bc-90f7-35c204f5ae47/process 
+[2026-05-09T09:37:06.914Z] ERROR: Unhandled error Payment has permanently failed {"stack":"Error: Payment has permanently failed\n    at processPayment (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\services\\payment.service.js:61:13)\n    at async process (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\controllers\\payment.controller.js:20:21)","path":"/api/v1/payments/d50537b3-10ea-49bc-90f7-35c204f5ae47/process","method":"POST"}
+[2026-05-09T09:42:56.712Z] INFO: Server running on port 3000 
+[2026-05-09T09:42:56.718Z] INFO: Retry scheduler started 
+[2026-05-09T09:42:59.504Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T09:42:59.581Z] INFO: Payment marked SUCCESS via webhook {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07"}
+[2026-05-09T09:42:59.604Z] INFO: Webhook processed {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07","eventType":"PAYMENT_SUCCESS"}
+[2026-05-09T09:45:34.321Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T09:45:34.325Z] WARN: Duplicate webhook received — ignoring {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07","eventType":"PAYMENT_SUCCESS"}
+[2026-05-09T09:47:44.156Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T09:47:44.177Z] WARN: Conflicting webhook — payment already succeeded {"paymentId":"4e88467e-e1a1-4591-a3cb-1850236adc07"}
+[2026-05-09T10:02:40.436Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:40.553Z] INFO: Payment created {"paymentId":"24d40881-0dac-4921-a3d9-d875bf893145","amount":100,"currency":"USD"}
+[2026-05-09T10:02:40.580Z] INFO: POST /api/v1/payments/24d40881-0dac-4921-a3d9-d875bf893145/process 
+[2026-05-09T10:02:40.623Z] INFO: Payment processing started {"paymentId":"24d40881-0dac-4921-a3d9-d875bf893145"}
+[2026-05-09T10:02:41.412Z] INFO: Gateway success {"paymentId":"24d40881-0dac-4921-a3d9-d875bf893145","amount":100}
+[2026-05-09T10:02:41.447Z] INFO: Payment succeeded {"paymentId":"24d40881-0dac-4921-a3d9-d875bf893145","gatewayRef":"GW-1778320961415"}
+[2026-05-09T10:02:41.462Z] INFO: GET /api/v1/payments/24d40881-0dac-4921-a3d9-d875bf893145 
+[2026-05-09T10:02:41.544Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:41.586Z] INFO: Payment created {"paymentId":"2be42ef8-f64d-4f9a-a659-1a9043f73a3b","amount":100,"currency":"USD"}
+[2026-05-09T10:02:41.610Z] INFO: POST /api/v1/payments/2be42ef8-f64d-4f9a-a659-1a9043f73a3b/process 
+[2026-05-09T10:02:41.647Z] INFO: Payment processing started {"paymentId":"2be42ef8-f64d-4f9a-a659-1a9043f73a3b"}
+[2026-05-09T10:02:41.880Z] INFO: Gateway success {"paymentId":"2be42ef8-f64d-4f9a-a659-1a9043f73a3b","amount":100}
+[2026-05-09T10:02:41.913Z] INFO: Payment succeeded {"paymentId":"2be42ef8-f64d-4f9a-a659-1a9043f73a3b","gatewayRef":"GW-1778320961881"}
+[2026-05-09T10:02:41.926Z] INFO: GET /api/v1/payments/2be42ef8-f64d-4f9a-a659-1a9043f73a3b 
+[2026-05-09T10:02:42.014Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:42.072Z] INFO: Payment created {"paymentId":"f52bb3d3-c136-4901-99b7-3d828e20f8ef","amount":100,"currency":"USD"}
+[2026-05-09T10:02:42.104Z] INFO: POST /api/v1/payments/f52bb3d3-c136-4901-99b7-3d828e20f8ef/process 
+[2026-05-09T10:02:42.144Z] INFO: Payment processing started {"paymentId":"f52bb3d3-c136-4901-99b7-3d828e20f8ef"}
+[2026-05-09T10:02:42.520Z] INFO: Gateway success {"paymentId":"f52bb3d3-c136-4901-99b7-3d828e20f8ef","amount":100}
+[2026-05-09T10:02:42.554Z] INFO: Payment succeeded {"paymentId":"f52bb3d3-c136-4901-99b7-3d828e20f8ef","gatewayRef":"GW-1778320962522"}
+[2026-05-09T10:02:42.568Z] INFO: GET /api/v1/payments/f52bb3d3-c136-4901-99b7-3d828e20f8ef 
+[2026-05-09T10:02:42.639Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:42.686Z] INFO: Payment created {"paymentId":"fb990f3e-a7de-470e-9a6f-7a64b7848044","amount":100,"currency":"USD"}
+[2026-05-09T10:02:42.717Z] INFO: POST /api/v1/payments/fb990f3e-a7de-470e-9a6f-7a64b7848044/process 
+[2026-05-09T10:02:42.722Z] INFO: Payment already succeeded {"paymentId":"fb990f3e-a7de-470e-9a6f-7a64b7848044"}
+[2026-05-09T10:02:43.998Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:44.143Z] INFO: Payment created {"paymentId":"d3a7c31d-d42c-4cbd-a440-4408574a3f84","amount":99.99,"currency":"USD"}
+[2026-05-09T10:02:44.299Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:44.378Z] INFO: Payment created {"paymentId":"80af9500-8f3b-4bc8-b38c-b43de5eeab8c","amount":50,"currency":"USD"}
+[2026-05-09T10:02:44.403Z] INFO: POST /api/v1/payments/80af9500-8f3b-4bc8-b38c-b43de5eeab8c/process 
+[2026-05-09T10:02:44.450Z] INFO: Payment processing started {"paymentId":"80af9500-8f3b-4bc8-b38c-b43de5eeab8c"}
+[2026-05-09T10:02:45.501Z] INFO: Gateway success {"paymentId":"80af9500-8f3b-4bc8-b38c-b43de5eeab8c","amount":50}
+[2026-05-09T10:02:45.542Z] INFO: Payment succeeded {"paymentId":"80af9500-8f3b-4bc8-b38c-b43de5eeab8c","gatewayRef":"GW-1778320965503"}
+[2026-05-09T10:02:45.598Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:45.638Z] INFO: Payment created {"paymentId":"b48ada81-d296-425c-8e8d-8eae100b8461","amount":25,"currency":"GBP"}
+[2026-05-09T10:02:45.650Z] INFO: GET /api/v1/payments/b48ada81-d296-425c-8e8d-8eae100b8461 
+[2026-05-09T10:02:45.713Z] INFO: GET /api/v1/payments/00000000-0000-0000-0000-000000000000 
+[2026-05-09T10:02:45.749Z] ERROR: Unhandled error Payment not found {"stack":"Error: Payment not found\n    at getPaymentById (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\services\\payment.service.js:147:23)\n    at getOne (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\controllers\\payment.controller.js:30:21)","path":"/api/v1/payments/00000000-0000-0000-0000-000000000000","method":"GET"}
+[2026-05-09T10:02:45.778Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:45.816Z] INFO: Payment created {"paymentId":"c6c40963-76cd-42f1-ac38-06d9e74a034d","amount":10,"currency":"USD"}
+[2026-05-09T10:02:45.827Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:45.869Z] INFO: Payment created {"paymentId":"851030fe-aba1-41ab-862b-13654858cf0c","amount":20,"currency":"USD"}
+[2026-05-09T10:02:45.879Z] INFO: GET /api/v1/payments 
+[2026-05-09T10:02:45.933Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:45.949Z] ERROR: Unhandled error Cannot read properties of undefined (reading 'map') {"stack":"TypeError: Cannot read properties of undefined (reading 'map')\n    at map (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\middleware\\validate.js:8:36)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\app.js:13:3)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\body-parser\\lib\\read.js:171:5\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:287:7)\n    at IncomingMessage.emit (node:events:518:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at processTicksAndRejections (node:internal/process/task_queues:90:21)","path":"/api/v1/payments","method":"POST"}
+[2026-05-09T10:02:46.004Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:46.010Z] ERROR: Unhandled error Cannot read properties of undefined (reading 'map') {"stack":"TypeError: Cannot read properties of undefined (reading 'map')\n    at map (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\middleware\\validate.js:8:36)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\app.js:13:3)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\body-parser\\lib\\read.js:171:5\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:287:7)\n    at IncomingMessage.emit (node:events:518:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at processTicksAndRejections (node:internal/process/task_queues:90:21)","path":"/api/v1/payments","method":"POST"}
+[2026-05-09T10:02:46.071Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:46.080Z] ERROR: Unhandled error Cannot read properties of undefined (reading 'map') {"stack":"TypeError: Cannot read properties of undefined (reading 'map')\n    at map (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\middleware\\validate.js:8:36)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\app.js:13:3)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\body-parser\\lib\\read.js:171:5\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:287:7)\n    at IncomingMessage.emit (node:events:518:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at processTicksAndRejections (node:internal/process/task_queues:90:21)","path":"/api/v1/payments","method":"POST"}
+[2026-05-09T10:02:46.152Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:46.231Z] INFO: Payment created {"paymentId":"6d3aef36-4116-4e8d-85f4-566821d89d03","amount":99.99,"currency":"USD"}
+[2026-05-09T10:02:46.242Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:02:46.266Z] INFO: Duplicate request — returning existing payment {"idempotencyKey":"test-key-123"}
+[2026-05-09T10:05:04.328Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:04.395Z] INFO: Payment created {"paymentId":"c1d4d9f3-4278-4cc7-ae1c-3fdbca8d92ff","amount":99.99,"currency":"USD"}
+[2026-05-09T10:05:04.481Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:04.525Z] INFO: Payment created {"paymentId":"c5a8c989-f680-42a3-b800-2608cb83c415","amount":50,"currency":"USD"}
+[2026-05-09T10:05:04.540Z] INFO: POST /api/v1/payments/c5a8c989-f680-42a3-b800-2608cb83c415/process 
+[2026-05-09T10:05:04.588Z] INFO: Payment processing started {"paymentId":"c5a8c989-f680-42a3-b800-2608cb83c415"}
+[2026-05-09T10:05:04.885Z] INFO: Gateway success {"paymentId":"c5a8c989-f680-42a3-b800-2608cb83c415","amount":50}
+[2026-05-09T10:05:04.946Z] INFO: Payment succeeded {"paymentId":"c5a8c989-f680-42a3-b800-2608cb83c415","gatewayRef":"GW-1778321104890"}
+[2026-05-09T10:05:05.023Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:05.081Z] INFO: Payment created {"paymentId":"d4753e61-5bd0-4c1a-9113-51f0c4ec7548","amount":25,"currency":"GBP"}
+[2026-05-09T10:05:05.101Z] INFO: GET /api/v1/payments/d4753e61-5bd0-4c1a-9113-51f0c4ec7548 
+[2026-05-09T10:05:05.175Z] INFO: GET /api/v1/payments/00000000-0000-0000-0000-000000000000 
+[2026-05-09T10:05:05.209Z] ERROR: Unhandled error Payment not found {"stack":"Error: Payment not found\n    at getPaymentById (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\services\\payment.service.js:147:23)\n    at getOne (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\controllers\\payment.controller.js:30:21)","path":"/api/v1/payments/00000000-0000-0000-0000-000000000000","method":"GET"}
+[2026-05-09T10:05:05.235Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:05.278Z] INFO: Payment created {"paymentId":"2c97631b-0966-45cb-bbb3-4082674f3238","amount":10,"currency":"USD"}
+[2026-05-09T10:05:05.421Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:05.491Z] INFO: Payment created {"paymentId":"51c1593c-30fa-4cf4-8898-8e6729e20911","amount":20,"currency":"USD"}
+[2026-05-09T10:05:05.520Z] INFO: GET /api/v1/payments 
+[2026-05-09T10:05:05.641Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:05.729Z] ERROR: Unhandled error Cannot read properties of undefined (reading 'map') {"stack":"TypeError: Cannot read properties of undefined (reading 'map')\n    at map (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\middleware\\validate.js:8:36)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\app.js:13:3)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\body-parser\\lib\\read.js:171:5\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:287:7)\n    at IncomingMessage.emit (node:events:518:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at processTicksAndRejections (node:internal/process/task_queues:90:21)","path":"/api/v1/payments","method":"POST"}
+[2026-05-09T10:05:06.122Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:06.195Z] ERROR: Unhandled error Cannot read properties of undefined (reading 'map') {"stack":"TypeError: Cannot read properties of undefined (reading 'map')\n    at map (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\middleware\\validate.js:8:36)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\app.js:13:3)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\body-parser\\lib\\read.js:171:5\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:287:7)\n    at IncomingMessage.emit (node:events:518:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at processTicksAndRejections (node:internal/process/task_queues:90:21)","path":"/api/v1/payments","method":"POST"}
+[2026-05-09T10:05:06.240Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:06.260Z] ERROR: Unhandled error Cannot read properties of undefined (reading 'map') {"stack":"TypeError: Cannot read properties of undefined (reading 'map')\n    at map (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\middleware\\validate.js:8:36)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\app.js:13:3)\n    at Layer.handleRequest (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\router\\index.js:291:5)\n    at C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\body-parser\\lib\\read.js:171:5\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\node_modules\\raw-body\\index.js:287:7)\n    at IncomingMessage.emit (node:events:518:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at processTicksAndRejections (node:internal/process/task_queues:90:21)","path":"/api/v1/payments","method":"POST"}
+[2026-05-09T10:05:06.292Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:06.341Z] INFO: Payment created {"paymentId":"32bb949c-e71d-47d1-97df-113d4fdeefe7","amount":99.99,"currency":"USD"}
+[2026-05-09T10:05:06.363Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:06.373Z] INFO: Duplicate request — returning existing payment {"idempotencyKey":"test-key-123"}
+[2026-05-09T10:05:08.614Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:08.690Z] INFO: Payment created {"paymentId":"261db08b-b146-474f-b517-d76b2de5d71f","amount":100,"currency":"USD"}
+[2026-05-09T10:05:08.710Z] INFO: POST /api/v1/payments/261db08b-b146-474f-b517-d76b2de5d71f/process 
+[2026-05-09T10:05:08.762Z] INFO: Payment processing started {"paymentId":"261db08b-b146-474f-b517-d76b2de5d71f"}
+[2026-05-09T10:05:09.071Z] INFO: Gateway success {"paymentId":"261db08b-b146-474f-b517-d76b2de5d71f","amount":100}
+[2026-05-09T10:05:09.125Z] INFO: Payment succeeded {"paymentId":"261db08b-b146-474f-b517-d76b2de5d71f","gatewayRef":"GW-1778321109073"}
+[2026-05-09T10:05:09.143Z] INFO: GET /api/v1/payments/261db08b-b146-474f-b517-d76b2de5d71f 
+[2026-05-09T10:05:09.212Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:09.252Z] INFO: Payment created {"paymentId":"16446156-edc5-42e4-a1d5-aeebeab2727f","amount":100,"currency":"USD"}
+[2026-05-09T10:05:09.270Z] INFO: POST /api/v1/payments/16446156-edc5-42e4-a1d5-aeebeab2727f/process 
+[2026-05-09T10:05:09.337Z] INFO: Payment processing started {"paymentId":"16446156-edc5-42e4-a1d5-aeebeab2727f"}
+[2026-05-09T10:05:10.054Z] INFO: Gateway success {"paymentId":"16446156-edc5-42e4-a1d5-aeebeab2727f","amount":100}
+[2026-05-09T10:05:10.092Z] INFO: Payment succeeded {"paymentId":"16446156-edc5-42e4-a1d5-aeebeab2727f","gatewayRef":"GW-1778321110056"}
+[2026-05-09T10:05:10.114Z] INFO: GET /api/v1/payments/16446156-edc5-42e4-a1d5-aeebeab2727f 
+[2026-05-09T10:05:10.206Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:10.265Z] INFO: Payment created {"paymentId":"c49db7af-30a0-4e69-961d-2e0da8b37e90","amount":100,"currency":"USD"}
+[2026-05-09T10:05:10.307Z] INFO: POST /api/v1/payments/c49db7af-30a0-4e69-961d-2e0da8b37e90/process 
+[2026-05-09T10:05:10.352Z] INFO: Payment processing started {"paymentId":"c49db7af-30a0-4e69-961d-2e0da8b37e90"}
+[2026-05-09T10:05:10.730Z] INFO: Gateway success {"paymentId":"c49db7af-30a0-4e69-961d-2e0da8b37e90","amount":100}
+[2026-05-09T10:05:10.773Z] INFO: Payment succeeded {"paymentId":"c49db7af-30a0-4e69-961d-2e0da8b37e90","gatewayRef":"GW-1778321110731"}
+[2026-05-09T10:05:10.789Z] INFO: GET /api/v1/payments/c49db7af-30a0-4e69-961d-2e0da8b37e90 
+[2026-05-09T10:05:10.863Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:05:10.906Z] INFO: Payment created {"paymentId":"bb517777-16c2-45de-a8c7-b0f16a672ac6","amount":100,"currency":"USD"}
+[2026-05-09T10:05:10.930Z] INFO: POST /api/v1/payments/bb517777-16c2-45de-a8c7-b0f16a672ac6/process 
+[2026-05-09T10:05:10.935Z] INFO: Payment already succeeded {"paymentId":"bb517777-16c2-45de-a8c7-b0f16a672ac6"}
+[2026-05-09T10:06:11.242Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:11.353Z] INFO: Payment created {"paymentId":"2a1d4b10-9ea0-4f76-b1ef-a88e33e1493f","amount":99.99,"currency":"USD"}
+[2026-05-09T10:06:11.431Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:11.469Z] INFO: Payment created {"paymentId":"8742ff44-44c1-4826-bc76-6d4ea9bddfa5","amount":50,"currency":"USD"}
+[2026-05-09T10:06:11.481Z] INFO: POST /api/v1/payments/8742ff44-44c1-4826-bc76-6d4ea9bddfa5/process 
+[2026-05-09T10:06:11.527Z] INFO: Payment processing started {"paymentId":"8742ff44-44c1-4826-bc76-6d4ea9bddfa5"}
+[2026-05-09T10:06:12.216Z] INFO: Gateway success {"paymentId":"8742ff44-44c1-4826-bc76-6d4ea9bddfa5","amount":50}
+[2026-05-09T10:06:12.255Z] INFO: Payment succeeded {"paymentId":"8742ff44-44c1-4826-bc76-6d4ea9bddfa5","gatewayRef":"GW-1778321172219"}
+[2026-05-09T10:06:12.316Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.359Z] INFO: Payment created {"paymentId":"bad66125-0425-4abc-9e56-63f2febee4b8","amount":25,"currency":"GBP"}
+[2026-05-09T10:06:12.372Z] INFO: GET /api/v1/payments/bad66125-0425-4abc-9e56-63f2febee4b8 
+[2026-05-09T10:06:12.442Z] INFO: GET /api/v1/payments/00000000-0000-0000-0000-000000000000 
+[2026-05-09T10:06:12.483Z] ERROR: Unhandled error Payment not found {"stack":"Error: Payment not found\n    at getPaymentById (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\services\\payment.service.js:147:23)\n    at getOne (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\controllers\\payment.controller.js:30:21)","path":"/api/v1/payments/00000000-0000-0000-0000-000000000000","method":"GET"}
+[2026-05-09T10:06:12.514Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.593Z] INFO: Payment created {"paymentId":"4033c7da-424d-40ac-93fc-44e45e113691","amount":10,"currency":"USD"}
+[2026-05-09T10:06:12.607Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.663Z] INFO: Payment created {"paymentId":"9418228e-84ad-4917-b252-1e2a87e8e9ba","amount":20,"currency":"USD"}
+[2026-05-09T10:06:12.681Z] INFO: GET /api/v1/payments 
+[2026-05-09T10:06:12.765Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.793Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.855Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.902Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.956Z] INFO: Payment created {"paymentId":"85834e16-c4d1-45e6-a1a9-5affeb26002e","amount":99.99,"currency":"USD"}
+[2026-05-09T10:06:12.971Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:12.977Z] INFO: Duplicate request — returning existing payment {"idempotencyKey":"test-key-123"}
+[2026-05-09T10:06:13.945Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:14.000Z] INFO: Payment created {"paymentId":"3e243814-6c81-4b47-a2d5-de58d875dc41","amount":100,"currency":"USD"}
+[2026-05-09T10:06:14.013Z] INFO: POST /api/v1/payments/3e243814-6c81-4b47-a2d5-de58d875dc41/process 
+[2026-05-09T10:06:14.054Z] INFO: Payment processing started {"paymentId":"3e243814-6c81-4b47-a2d5-de58d875dc41"}
+[2026-05-09T10:06:15.206Z] INFO: Gateway success {"paymentId":"3e243814-6c81-4b47-a2d5-de58d875dc41","amount":100}
+[2026-05-09T10:06:15.244Z] INFO: Payment succeeded {"paymentId":"3e243814-6c81-4b47-a2d5-de58d875dc41","gatewayRef":"GW-1778321175207"}
+[2026-05-09T10:06:15.258Z] INFO: GET /api/v1/payments/3e243814-6c81-4b47-a2d5-de58d875dc41 
+[2026-05-09T10:06:15.316Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:15.356Z] INFO: Payment created {"paymentId":"0668ee4c-b2f2-4c7e-8deb-d72ca4ad3851","amount":100,"currency":"USD"}
+[2026-05-09T10:06:15.364Z] INFO: POST /api/v1/payments/0668ee4c-b2f2-4c7e-8deb-d72ca4ad3851/process 
+[2026-05-09T10:06:15.403Z] INFO: Payment processing started {"paymentId":"0668ee4c-b2f2-4c7e-8deb-d72ca4ad3851"}
+[2026-05-09T10:06:16.002Z] INFO: Gateway success {"paymentId":"0668ee4c-b2f2-4c7e-8deb-d72ca4ad3851","amount":100}
+[2026-05-09T10:06:16.077Z] INFO: Payment succeeded {"paymentId":"0668ee4c-b2f2-4c7e-8deb-d72ca4ad3851","gatewayRef":"GW-1778321176009"}
+[2026-05-09T10:06:16.094Z] INFO: GET /api/v1/payments/0668ee4c-b2f2-4c7e-8deb-d72ca4ad3851 
+[2026-05-09T10:06:16.150Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:16.187Z] INFO: Payment created {"paymentId":"0b208c4f-4cc5-4ae7-b160-f22f09b2ddfa","amount":100,"currency":"USD"}
+[2026-05-09T10:06:16.222Z] INFO: POST /api/v1/payments/0b208c4f-4cc5-4ae7-b160-f22f09b2ddfa/process 
+[2026-05-09T10:06:16.257Z] INFO: Payment processing started {"paymentId":"0b208c4f-4cc5-4ae7-b160-f22f09b2ddfa"}
+[2026-05-09T10:06:17.410Z] INFO: Gateway success {"paymentId":"0b208c4f-4cc5-4ae7-b160-f22f09b2ddfa","amount":100}
+[2026-05-09T10:06:17.562Z] INFO: Payment succeeded {"paymentId":"0b208c4f-4cc5-4ae7-b160-f22f09b2ddfa","gatewayRef":"GW-1778321177412"}
+[2026-05-09T10:06:17.573Z] INFO: GET /api/v1/payments/0b208c4f-4cc5-4ae7-b160-f22f09b2ddfa 
+[2026-05-09T10:06:17.650Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:06:17.698Z] INFO: Payment created {"paymentId":"ef03bb26-0dc5-4fb4-96ce-891f9cd2d922","amount":100,"currency":"USD"}
+[2026-05-09T10:06:17.725Z] INFO: POST /api/v1/payments/ef03bb26-0dc5-4fb4-96ce-891f9cd2d922/process 
+[2026-05-09T10:06:17.795Z] INFO: Payment already succeeded {"paymentId":"ef03bb26-0dc5-4fb4-96ce-891f9cd2d922"}
+[2026-05-09T10:15:20.592Z] INFO: Server running on port 3000 
+[2026-05-09T10:15:20.596Z] INFO: Retry scheduler started 
+[2026-05-09T10:15:55.613Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:15:55.680Z] INFO: Payment created {"paymentId":"84dbad79-2c47-41e9-a387-1b99670ef899","amount":100,"currency":"USD"}
+[2026-05-09T10:15:55.711Z] INFO: POST /api/v1/payments/84dbad79-2c47-41e9-a387-1b99670ef899/process 
+[2026-05-09T10:15:55.753Z] INFO: Payment processing started {"paymentId":"84dbad79-2c47-41e9-a387-1b99670ef899"}
+[2026-05-09T10:15:56.486Z] INFO: Gateway success {"paymentId":"84dbad79-2c47-41e9-a387-1b99670ef899","amount":100}
+[2026-05-09T10:15:56.559Z] INFO: Payment succeeded {"paymentId":"84dbad79-2c47-41e9-a387-1b99670ef899","gatewayRef":"GW-1778321756497"}
+[2026-05-09T10:15:56.577Z] INFO: GET /api/v1/payments/84dbad79-2c47-41e9-a387-1b99670ef899 
+[2026-05-09T10:15:56.666Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:15:56.717Z] INFO: Payment created {"paymentId":"c31ae5f8-c9a3-4686-9dfa-178e26729fc5","amount":100,"currency":"USD"}
+[2026-05-09T10:15:56.769Z] INFO: POST /api/v1/payments/c31ae5f8-c9a3-4686-9dfa-178e26729fc5/process 
+[2026-05-09T10:15:56.828Z] INFO: Payment processing started {"paymentId":"c31ae5f8-c9a3-4686-9dfa-178e26729fc5"}
+[2026-05-09T10:15:57.882Z] INFO: Gateway success {"paymentId":"c31ae5f8-c9a3-4686-9dfa-178e26729fc5","amount":100}
+[2026-05-09T10:15:57.995Z] INFO: Payment succeeded {"paymentId":"c31ae5f8-c9a3-4686-9dfa-178e26729fc5","gatewayRef":"GW-1778321757887"}
+[2026-05-09T10:15:58.012Z] INFO: GET /api/v1/payments/c31ae5f8-c9a3-4686-9dfa-178e26729fc5 
+[2026-05-09T10:15:58.139Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:15:58.271Z] INFO: Payment created {"paymentId":"1b8662c9-c121-473f-bbc5-eaccc4a3526a","amount":100,"currency":"USD"}
+[2026-05-09T10:15:58.408Z] INFO: POST /api/v1/payments/1b8662c9-c121-473f-bbc5-eaccc4a3526a/process 
+[2026-05-09T10:15:58.454Z] INFO: Payment processing started {"paymentId":"1b8662c9-c121-473f-bbc5-eaccc4a3526a"}
+[2026-05-09T10:15:58.456Z] WARN: Gateway failure {"paymentId":"1b8662c9-c121-473f-bbc5-eaccc4a3526a"}
+[2026-05-09T10:15:58.546Z] WARN: Payment permanently failed {"paymentId":"1b8662c9-c121-473f-bbc5-eaccc4a3526a","retryCount":4,"nextRetryAt":null}
+[2026-05-09T10:15:58.574Z] INFO: GET /api/v1/payments/1b8662c9-c121-473f-bbc5-eaccc4a3526a 
+[2026-05-09T10:15:58.787Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:15:58.883Z] INFO: Payment created {"paymentId":"9ef3c8bc-d579-4207-a332-a71edf95c75b","amount":100,"currency":"USD"}
+[2026-05-09T10:15:58.913Z] INFO: POST /api/v1/payments/9ef3c8bc-d579-4207-a332-a71edf95c75b/process 
+[2026-05-09T10:15:58.925Z] INFO: Payment already succeeded {"paymentId":"9ef3c8bc-d579-4207-a332-a71edf95c75b"}
+[2026-05-09T10:15:59.999Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:00.068Z] INFO: Payment created {"paymentId":"3380d596-42f0-4d15-adc5-1f85f0c6ee9b","amount":99.99,"currency":"USD"}
+[2026-05-09T10:16:00.149Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:00.224Z] INFO: Payment created {"paymentId":"99e9a749-bdf2-4d37-9834-2c9bb2d8cf5b","amount":50,"currency":"USD"}
+[2026-05-09T10:16:00.234Z] INFO: POST /api/v1/payments/99e9a749-bdf2-4d37-9834-2c9bb2d8cf5b/process 
+[2026-05-09T10:16:00.280Z] INFO: Payment processing started {"paymentId":"99e9a749-bdf2-4d37-9834-2c9bb2d8cf5b"}
+[2026-05-09T10:16:00.760Z] INFO: Gateway success {"paymentId":"99e9a749-bdf2-4d37-9834-2c9bb2d8cf5b","amount":50}
+[2026-05-09T10:16:00.797Z] INFO: Payment succeeded {"paymentId":"99e9a749-bdf2-4d37-9834-2c9bb2d8cf5b","gatewayRef":"GW-1778321760762"}
+[2026-05-09T10:16:00.867Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:00.913Z] INFO: Payment created {"paymentId":"9958b244-b506-4122-9926-10cc8461d8b2","amount":25,"currency":"GBP"}
+[2026-05-09T10:16:00.933Z] INFO: GET /api/v1/payments/9958b244-b506-4122-9926-10cc8461d8b2 
+[2026-05-09T10:16:01.000Z] INFO: GET /api/v1/payments/00000000-0000-0000-0000-000000000000 
+[2026-05-09T10:16:01.045Z] ERROR: Unhandled error Payment not found {"stack":"Error: Payment not found\n    at getPaymentById (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\services\\payment.service.js:147:23)\n    at getOne (C:\\Users\\Admin\\OneDrive\\Desktop\\payment-process-system\\src\\controllers\\payment.controller.js:30:21)","path":"/api/v1/payments/00000000-0000-0000-0000-000000000000","method":"GET"}
+[2026-05-09T10:16:01.156Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:01.215Z] INFO: Payment created {"paymentId":"d0217fc8-a7c2-495d-9a46-59e8f12b8142","amount":10,"currency":"USD"}
+[2026-05-09T10:16:01.232Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:01.291Z] INFO: Payment created {"paymentId":"cda03e66-3f60-4245-aca1-9e215fca97ad","amount":20,"currency":"USD"}
+[2026-05-09T10:16:01.304Z] INFO: GET /api/v1/payments 
+[2026-05-09T10:16:01.376Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:01.411Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:01.473Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:01.512Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:01.560Z] INFO: Payment created {"paymentId":"1b991210-f695-4093-bdfd-996279a54149","amount":99.99,"currency":"USD"}
+[2026-05-09T10:16:01.576Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:16:01.580Z] INFO: Duplicate request — returning existing payment {"idempotencyKey":"test-key-123"}
+[2026-05-09T10:17:31.215Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:17:31.263Z] INFO: Payment created {"paymentId":"6400a297-2e0f-4709-b741-7a69bcb74bb1","amount":99.99,"currency":"USD"}
+[2026-05-09T10:17:31.292Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T10:17:31.343Z] INFO: Payment marked SUCCESS via webhook {"paymentId":"6400a297-2e0f-4709-b741-7a69bcb74bb1"}
+[2026-05-09T10:17:31.362Z] INFO: Webhook processed {"paymentId":"6400a297-2e0f-4709-b741-7a69bcb74bb1","eventType":"PAYMENT_SUCCESS"}
+[2026-05-09T10:17:31.447Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:17:31.486Z] INFO: Payment created {"paymentId":"ccc26bec-ff86-408c-ab72-8fb6f5ee878e","amount":99.99,"currency":"USD"}
+[2026-05-09T10:17:31.501Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T10:17:31.562Z] INFO: Payment marked SUCCESS via webhook {"paymentId":"ccc26bec-ff86-408c-ab72-8fb6f5ee878e"}
+[2026-05-09T10:17:31.581Z] INFO: Webhook processed {"paymentId":"ccc26bec-ff86-408c-ab72-8fb6f5ee878e","eventType":"PAYMENT_SUCCESS"}
+[2026-05-09T10:17:31.596Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T10:17:31.600Z] WARN: Duplicate webhook received — ignoring {"paymentId":"ccc26bec-ff86-408c-ab72-8fb6f5ee878e","eventType":"PAYMENT_SUCCESS"}
+[2026-05-09T10:17:31.685Z] INFO: POST /api/v1/payments 
+[2026-05-09T10:17:31.725Z] INFO: Payment created {"paymentId":"260d94e7-90e4-47dd-870a-f6b54abead7b","amount":99.99,"currency":"USD"}
+[2026-05-09T10:17:31.768Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T10:17:31.791Z] WARN: Conflicting webhook — payment already succeeded {"paymentId":"260d94e7-90e4-47dd-870a-f6b54abead7b"}
+[2026-05-09T10:17:31.897Z] INFO: POST /api/v1/webhooks 
+[2026-05-09T10:17:31.988Z] INFO: POST /api/v1/webhooks 

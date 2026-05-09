@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Payment {
+  id             String         @id @default(uuid())
+  idempotencyKey String         @unique
+  amount         Float
+  currency       String
+  status         String         @default("PENDING")
+  retryCount     Int            @default(0)
+  maxRetries     Int            @default(3)
+  nextRetryAt    DateTime?
+  gatewayRef     String?
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+  events         PaymentEvent[]
+  webhooks       WebhookEvent[]
+}
+
+model PaymentEvent {
+  id        String   @id @default(uuid())
+  paymentId String
+  event     String
+  data      String?
+  createdAt DateTime @default(now())
+  payment   Payment  @relation(fields: [paymentId], references: [id])
+}
+
+model WebhookEvent {
+  id        String   @id @default(uuid())
+  paymentId String
+  eventType String
+  payload   String?
+  processed Boolean  @default(false)
+  createdAt DateTime @default(now())
+  payment   Payment  @relation(fields: [paymentId], references: [id])
+}
