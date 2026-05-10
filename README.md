@@ -156,6 +156,8 @@ npm test
 ---
 
 ## Project Structure
+
+```
 src/
 ├── config/         # App configuration
 ├── controllers/    # Route handlers
@@ -167,7 +169,7 @@ src/
 tests/              # Jest test suites
 prisma/             # Database schema & migrations
 logs/               # Winston log files
-
+```
 ---
 
 ## Environment Variables
